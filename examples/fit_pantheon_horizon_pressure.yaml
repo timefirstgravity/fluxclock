@@ -1,0 +1,36 @@
+# FluxClock example: Testing imagination modifications against Pantheon+ data
+#
+# This configuration demonstrates how to test imagination modifications
+# (specifically horizon pressure) against real Pantheon+ supernova data
+# for falsifiable model comparison.
+#
+# Usage:
+#   python scripts/pantheon_binned_to_csv.py --binned --bins 25
+#   python -m fluxclock.cli_fit --model examples/fit_pantheon_horizon_pressure.yaml \
+#     --sn examples/data/sn_mu_pantheon_binned.csv --report-aicbic \
+#     --outbase runs/pantheon_horizon_pressure
+
+mode: frw
+t_end: 12.0  # Sufficient evolution time for data confrontation
+dt: 0.003
+
+# Base cosmology parameters  
+params:
+  frw:
+    H0: 0.07        # H₀ ≈ 70 km/s/Mpc
+    Omega_m: 0.3    # Standard matter density
+    Omega_L: 0.7    # Dark energy baseline
+    Omega_r: 8.5e-5
+
+# Imagination modification: Horizon pressure
+# Provides IR suppression as alternative to dark energy
+mods:
+  - name: horizon_pressure
+    kwargs:
+      alpha: 0.02   # Moderate suppression strength
+      power: 2.0    # Quadratic form: H → H - α(aH)²
+
+integrator: rk4
+
+# NOTE: For data confrontation, ensure the modification allows 
+# evolution to reach z≈0. Strong suppression may prevent this.

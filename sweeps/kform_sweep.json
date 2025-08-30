@@ -1,0 +1,212 @@
+[
+  {
+    "phi_global_slope": 0.0,
+    "max_flux_moment": 1.2599687951364977,
+    "success": true,
+    "k_c": 5.0,
+    "nu": 1.0
+  },
+  {
+    "phi_global_slope": 0.0,
+    "max_flux_moment": 1.2599687951364977,
+    "success": true,
+    "k_c": 5.0,
+    "nu": 1.5
+  },
+  {
+    "phi_global_slope": 0.0,
+    "max_flux_moment": 1.2599687951364977,
+    "success": true,
+    "k_c": 5.0,
+    "nu": 2.0
+  },
+  {
+    "phi_global_slope": 0.0,
+    "max_flux_moment": 1.2599687951364977,
+    "success": true,
+    "k_c": 5.0,
+    "nu": 2.5
+  },
+  {
+    "phi_global_slope": 0.0,
+    "max_flux_moment": 1.2599687951364977,
+    "success": true,
+    "k_c": 5.0,
+    "nu": 3.0
+  },
+  {
+    "phi_global_slope": 0.0,
+    "max_flux_moment": 1.2599687951364977,
+    "success": true,
+    "k_c": 10.0,
+    "nu": 1.0
+  },
+  {
+    "phi_global_slope": 0.0,
+    "max_flux_moment": 1.2599687951364977,
+    "success": true,
+    "k_c": 10.0,
+    "nu": 1.5
+  },
+  {
+    "phi_global_slope": 0.0,
+    "max_flux_moment": 1.2599687951364977,
+    "success": true,
+    "k_c": 10.0,
+    "nu": 2.0
+  },
+  {
+    "phi_global_slope": 0.0,
+    "max_flux_moment": 1.2599687951364977,
+    "success": true,
+    "k_c": 10.0,
+    "nu": 2.5
+  },
+  {
+    "phi_global_slope": 0.0,
+    "max_flux_moment": 1.2599687951364977,
+    "success": true,
+    "k_c": 10.0,
+    "nu": 3.0
+  },
+  {
+    "phi_global_slope": 0.0,
+    "max_flux_moment": 1.2599687951364977,
+    "success": true,
+    "k_c": 15.0,
+    "nu": 1.0
+  },
+  {
+    "phi_global_slope": 0.0,
+    "max_flux_moment": 1.2599687951364977,
+    "success": true,
+    "k_c": 15.0,
+    "nu": 1.5
+  },
+  {
+    "phi_global_slope": 0.0,
+    "max_flux_moment": 1.2599687951364977,
+    "success": true,
+    "k_c": 15.0,
+    "nu": 2.0
+  },
+  {
+    "phi_global_slope": 0.0,
+    "max_flux_moment": 1.2599687951364977,
+    "success": true,
+    "k_c": 15.0,
+    "nu": 2.5
+  },
+  {
+    "phi_global_slope": 0.0,
+    "max_flux_moment": 1.2599687951364977,
+    "success": true,
+    "k_c": 15.0,
+    "nu": 3.0
+  },
+  {
+    "phi_global_slope": 0.0,
+    "max_flux_moment": 1.2599687951364977,
+    "success": true,
+    "k_c": 20.0,
+    "nu": 1.0
+  },
+  {
+    "phi_global_slope": 0.0,
+    "max_flux_moment": 1.2599687951364977,
+    "success": true,
+    "k_c": 20.0,
+    "nu": 1.5
+  },
+  {
+    "phi_global_slope": 0.0,
+    "max_flux_moment": 1.2599687951364977,
+    "success": true,
+    "k_c": 20.0,
+    "nu": 2.0
+  },
+  {
+    "phi_global_slope": 0.0,
+    "max_flux_moment": 1.2599687951364977,
+    "success": true,
+    "k_c": 20.0,
+    "nu": 2.5
+  },
+  {
+    "phi_global_slope": 0.0,
+    "max_flux_moment": 1.2599687951364977,
+    "success": true,
+    "k_c": 20.0,
+    "nu": 3.0
+  },
+  {
+    "phi_global_slope": 0.0,
+    "max_flux_moment": 1.2599687951364977,
+    "success": true,
+    "k_c": 30.0,
+    "nu": 1.0
+  },
+  {
+    "phi_global_slope": 0.0,
+    "max_flux_moment": 1.2599687951364977,
+    "success": true,
+    "k_c": 30.0,
+    "nu": 1.5
+  },
+  {
+    "phi_global_slope": 0.0,
+    "max_flux_moment": 1.2599687951364977,
+    "success": true,
+    "k_c": 30.0,
+    "nu": 2.0
+  },
+  {
+    "phi_global_slope": 0.0,
+    "max_flux_moment": 1.2599687951364977,
+    "success": true,
+    "k_c": 30.0,
+    "nu": 2.5
+  },
+  {
+    "phi_global_slope": 0.0,
+    "max_flux_moment": 1.2599687951364977,
+    "success": true,
+    "k_c": 30.0,
+    "nu": 3.0
+  },
+  {
+    "phi_global_slope": 0.0,
+    "max_flux_moment": 1.2599687951364977,
+    "success": true,
+    "k_c": 50.0,
+    "nu": 1.0
+  },
+  {
+    "phi_global_slope": 0.0,
+    "max_flux_moment": 1.2599687951364977,
+    "success": true,
+    "k_c": 50.0,
+    "nu": 1.5
+  },
+  {
+    "phi_global_slope": 0.0,
+    "max_flux_moment": 1.2599687951364977,
+    "success": true,
+    "k_c": 50.0,
+    "nu": 2.0
+  },
+  {
+    "phi_global_slope": 0.0,
+    "max_flux_moment": 1.2599687951364977,
+    "success": true,
+    "k_c": 50.0,
+    "nu": 2.5
+  },
+  {
+    "phi_global_slope": 0.0,
+    "max_flux_moment": 1.2599687951364977,
+    "success": true,
+    "k_c": 50.0,
+    "nu": 3.0
+  }
+]

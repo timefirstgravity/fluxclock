@@ -1,0 +1,13 @@
+{
+  "test_type": "impulse",
+  "signal_params": {
+    "t_impulse": 0.4,
+    "width": 0.02
+  },
+  "causality": {
+    "baseline": {
+      "pre_signal_std": 0.011447077615810408,
+      "post_signal_std": 0.01685773360999281,
+      "peak_time": 1.0000000000000007,
+      "signal_time": 0.4,
+      "causal": 

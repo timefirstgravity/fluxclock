@@ -1,0 +1,55 @@
+{
+  "model": {
+    "mode": "frw",
+    "t_end": 12.0,
+    "dt": 0.002,
+    "params": {
+      "frw": {
+        "H0": 0.07,
+        "Omega_m": 0.315,
+        "Omega_L": 0.685,
+        "Omega_r": 8.5e-05
+      }
+    },
+    "mods": [
+      {
+        "name": "time_form_factor_causal",
+        "kwargs": {
+          "tau": 0.1,
+          "stages": 2,
+          "gain": 1.0,
+          "clamp": 1.0
+        }
+      }
+    ],
+    "integrator": "rk4"
+  },
+  "results": {
+    "cc": {
+      "chi2": NaN,
+      "ndof": 11,
+      "alpha": 1.0,
+      "covariance_used": false
+    },
+    "sn": {
+      "chi2": 4229.065701865359,
+      "ndof": 199,
+      "beta": 157.90558124437533,
+      "covariance_used": true
+    },
+    "bao": {
+      "chi2": NaN,
+      "ndof": 4,
+      "s": 1.0,
+      "r_d_Mpc": 1.0
+    },
+    "combined": {
+      "chi2": NaN,
+      "N": 217,
+      "k_nuisance": 3,
+      "AIC": NaN,
+      "BIC": NaN,
+      "chi2_per_dof": NaN
+    }
+  }
+}

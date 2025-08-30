@@ -1,0 +1,17 @@
+{
+  "config": {
+    "mode": "frw",
+    "t_end": 1.0,
+    "dt": 0.0005,
+    "a0": 1.0,
+    "params": {
+      "frw": {
+        "H0": 0.1,
+        "Omega_m": 0.0,
+        "Omega_r": 0.0,
+        "Omega_L": 1.0
+      }
+    },
+    "mods": []
+  }
+}

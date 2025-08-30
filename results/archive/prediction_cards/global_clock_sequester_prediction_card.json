@@ -1,0 +1,58 @@
+{
+  "mod_name": "Global Clock Sequester",
+  "physics": "Running mean removal of \u03c6_global drift",
+  "parameters": {
+    "tau": [
+      0.1,
+      0.2,
+      0.5
+    ],
+    "strength": [
+      0.3,
+      0.5,
+      0.8
+    ]
+  },
+  "predictions": {
+    "H_eff_deviation": {
+      "z_range": [
+        0.0,
+        2.0
+      ],
+      "percent_suppression": [
+        30,
+        60,
+        80
+      ],
+      "signature": "Smooth late-time H(z) reduction"
+    },
+    "redshift_drift": {
+      "z_test": [
+        0.2,
+        0.5,
+        1.0
+      ],
+      "dzdt_suppression": [
+        0.4,
+        0.6,
+        0.8
+      ],
+      "observability": "ELT redshift drift measurements (2030+)"
+    },
+    "standard_sirens": {
+      "distance_deviation": [
+        -5,
+        -10,
+        -15
+      ],
+      "signature": "Systematic under-distance vs \u039bCDM",
+      "observability": "LIGO-Virgo O5+ (2027+)"
+    }
+  },
+  "falsifiability": {
+    "null_test": "If \u03c4\u21920: recovers \u039bCDM exactly",
+    "distinctive": "Linear H(z) suppression, no k-dependence",
+    "timeline": "Testable with 2027+ standard sirens"
+  },
+  "causality_status": "\u2705 PASS (causal, stable)"
+}

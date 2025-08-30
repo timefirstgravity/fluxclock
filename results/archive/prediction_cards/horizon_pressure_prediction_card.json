@@ -1,0 +1,63 @@
+{
+  "mod_name": "Horizon Pressure",
+  "physics": "IR counterterm H \u2192 H - \u03b1(aH)^p suppression",
+  "parameters": {
+    "alpha": [
+      0.03,
+      0.05,
+      0.08
+    ],
+    "power": [
+      1.5,
+      2.0,
+      2.5
+    ]
+  },
+  "predictions": {
+    "H_eff_deviation": {
+      "z_range": [
+        0.0,
+        3.0
+      ],
+      "percent_suppression": [
+        40,
+        65,
+        85
+      ],
+      "signature": "Nonlinear U-shaped H(z) evolution"
+    },
+    "w_eff_evolution": {
+      "late_time_w": [
+        -0.5,
+        -0.3,
+        0.0
+      ],
+      "signature": "w_eff \u2192 0 at late times (matter-like)",
+      "observability": "Euclid/DESI dark energy evolution"
+    },
+    "late_ISW": {
+      "temperature_deviation": [
+        2,
+        5,
+        8
+      ],
+      "signature": "Enhanced late-time ISW (slower decay)",
+      "observability": "CMB-LSS cross-correlation"
+    },
+    "standard_sirens": {
+      "distance_deviation": [
+        -8,
+        -15,
+        -25
+      ],
+      "signature": "Strong under-distance, power-law dependence",
+      "observability": "Einstein Telescope (2035+)"
+    }
+  },
+  "falsifiability": {
+    "null_test": "If \u03b1=0: recovers \u039bCDM exactly",
+    "distinctive": "Power-law H(z) suppression, w_eff \u2192 0",
+    "timeline": "Testable with Euclid+DESI (2025+)"
+  },
+  "causality_status": "\u2705 PASS (causal, stable)"
+}

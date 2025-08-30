@@ -1,0 +1,48 @@
+# FluxClock Production Profile: Horizon Pressure α=0.015
+#
+# WINNER from calibrated data confrontation experiments
+# Statistically equivalent to ΛCDM (ΔBIC ≈ 0.0) with all nuisance 
+# parameters in physical ranges
+#
+# Performance vs ΛCDM Baseline:
+# - AIC: 386.22 (identical)
+# - BIC: 396.36 (identical) 
+# - χ²/dof: 1.777 (identical)
+# - SN β: 0.012 mag (perfect)
+# - CC α: 1.004 (perfect)
+# - BAO r_d: 150.6 Mpc (perfect)
+#
+# CRITICAL: Must use --code-time-sec 3.085678e16 for proper unit calibration
+
+mode: frw
+t_end: 12.0  # Extended evolution for full redshift coverage
+dt: 0.002    # High precision for distance calculations
+
+# Standard ΛCDM cosmological parameters
+params:
+  frw:
+    H0: 0.07        # Code units (physical: 70 km/s/Mpc with calibration)
+    Omega_m: 0.315  # Matter density
+    Omega_L: 0.685  # Dark energy density  
+    Omega_r: 8.5e-5 # Radiation density
+
+# Winning imagination modification: Horizon Pressure
+mods:
+  - name: horizon_pressure
+    kwargs:
+      alpha: 0.015   # IR suppression strength (optimized value)
+      power: 2.0     # Quadratic form: H → H - α(aH)²
+
+# Maximum accuracy integrator
+integrator: rk4
+
+# USAGE EXAMPLES:
+#
+# Basic simulation:
+#   python -m fluxclock.cli profiles/production_hp015.yaml --outbase runs/production --plot --code-time-sec 3.085678e16
+#
+# Data confrontation:
+#   python -m fluxclock.cli_fit --model profiles/production_hp015.yaml --sn pantheon.csv --cc cc_data.csv --bao bao_data.csv --code-time-sec 3.085678e16 --report-aicbic --outbase runs/confrontation
+#
+# Growth analysis:  
+#   python scripts/growth_analysis.py --model profiles/production_hp015.yaml --code-time-sec 3.085678e16

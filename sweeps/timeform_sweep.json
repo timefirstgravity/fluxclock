@@ -1,0 +1,212 @@
+[
+  {
+    "phi_global_slope": -0.0004265967776790016,
+    "max_flux_moment": NaN,
+    "success": true,
+    "tau": 0.05,
+    "stages": 1
+  },
+  {
+    "phi_global_slope": 0.00038825101351388754,
+    "max_flux_moment": NaN,
+    "success": true,
+    "tau": 0.05,
+    "stages": 2
+  },
+  {
+    "phi_global_slope": 2.9224417724911766e-05,
+    "max_flux_moment": NaN,
+    "success": true,
+    "tau": 0.05,
+    "stages": 3
+  },
+  {
+    "phi_global_slope": 1.1142147096375672e-09,
+    "max_flux_moment": NaN,
+    "success": true,
+    "tau": 0.05,
+    "stages": 4
+  },
+  {
+    "phi_global_slope": 9.555079014814398e-10,
+    "max_flux_moment": NaN,
+    "success": true,
+    "tau": 0.05,
+    "stages": 5
+  },
+  {
+    "phi_global_slope": -0.001600846365002297,
+    "max_flux_moment": NaN,
+    "success": true,
+    "tau": 0.1,
+    "stages": 1
+  },
+  {
+    "phi_global_slope": 0.0013414197598459914,
+    "max_flux_moment": NaN,
+    "success": true,
+    "tau": 0.1,
+    "stages": 2
+  },
+  {
+    "phi_global_slope": 0.00024095250677209044,
+    "max_flux_moment": NaN,
+    "success": true,
+    "tau": 0.1,
+    "stages": 3
+  },
+  {
+    "phi_global_slope": 2.7683033904021885e-07,
+    "max_flux_moment": NaN,
+    "success": true,
+    "tau": 0.1,
+    "stages": 4
+  },
+  {
+    "phi_global_slope": -6.745525860756216e-07,
+    "max_flux_moment": NaN,
+    "success": true,
+    "tau": 0.1,
+    "stages": 5
+  },
+  {
+    "phi_global_slope": -0.00545220016055811,
+    "max_flux_moment": NaN,
+    "success": true,
+    "tau": 0.2,
+    "stages": 1
+  },
+  {
+    "phi_global_slope": 0.0034968341251711693,
+    "max_flux_moment": NaN,
+    "success": true,
+    "tau": 0.2,
+    "stages": 2
+  },
+  {
+    "phi_global_slope": 0.001805716532407346,
+    "max_flux_moment": NaN,
+    "success": true,
+    "tau": 0.2,
+    "stages": 3
+  },
+  {
+    "phi_global_slope": 0.00024451565128097213,
+    "max_flux_moment": NaN,
+    "success": true,
+    "tau": 0.2,
+    "stages": 4
+  },
+  {
+    "phi_global_slope": -0.00014435871038106303,
+    "max_flux_moment": NaN,
+    "success": true,
+    "tau": 0.2,
+    "stages": 5
+  },
+  {
+    "phi_global_slope": -0.010204302766826887,
+    "max_flux_moment": NaN,
+    "success": true,
+    "tau": 0.3,
+    "stages": 1
+  },
+  {
+    "phi_global_slope": 0.004332393465720438,
+    "max_flux_moment": NaN,
+    "success": true,
+    "tau": 0.3,
+    "stages": 2
+  },
+  {
+    "phi_global_slope": 0.004424771201862301,
+    "max_flux_moment": NaN,
+    "success": true,
+    "tau": 0.3,
+    "stages": 3
+  },
+  {
+    "phi_global_slope": 0.001858512771624334,
+    "max_flux_moment": NaN,
+    "success": true,
+    "tau": 0.3,
+    "stages": 4
+  },
+  {
+    "phi_global_slope": 0.00011114908691907472,
+    "max_flux_moment": NaN,
+    "success": true,
+    "tau": 0.3,
+    "stages": 5
+  },
+  {
+    "phi_global_slope": -0.019392751161773934,
+    "max_flux_moment": NaN,
+    "success": true,
+    "tau": 0.5,
+    "stages": 1
+  },
+  {
+    "phi_global_slope": 0.0014818731703532865,
+    "max_flux_moment": NaN,
+    "success": true,
+    "tau": 0.5,
+    "stages": 2
+  },
+  {
+    "phi_global_slope": 0.00745450913032214,
+    "max_flux_moment": NaN,
+    "success": true,
+    "tau": 0.5,
+    "stages": 3
+  },
+  {
+    "phi_global_slope": 0.006921579517797597,
+    "max_flux_moment": NaN,
+    "success": true,
+    "tau": 0.5,
+    "stages": 4
+  },
+  {
+    "phi_global_slope": 0.0043138902824964775,
+    "max_flux_moment": NaN,
+    "success": true,
+    "tau": 0.5,
+    "stages": 5
+  },
+  {
+    "phi_global_slope": -0.029868443124001515,
+    "max_flux_moment": NaN,
+    "success": true,
+    "tau": 0.8,
+    "stages": 1
+  },
+  {
+    "phi_global_slope": -0.006981211918034687,
+    "max_flux_moment": NaN,
+    "success": true,
+    "tau": 0.8,
+    "stages": 2
+  },
+  {
+    "phi_global_slope": 0.004680662738537495,
+    "max_flux_moment": NaN,
+    "success": true,
+    "tau": 0.8,
+    "stages": 3
+  },
+  {
+    "phi_global_slope": 0.009358658520086193,
+    "max_flux_moment": NaN,
+    "success": true,
+    "tau": 0.8,
+    "stages": 4
+  },
+  {
+    "phi_global_slope": 0.00997322057351095,
+    "max_flux_moment": NaN,
+    "success": true,
+    "tau": 0.8,
+    "stages": 5
+  }
+]

@@ -1,0 +1,27 @@
+# FluxClock example: Full covariance fitting with Pantheon+ data
+#
+# This configuration demonstrates rigorous statistical analysis using
+# the full Pantheon+ covariance matrix for precise model constraints.
+#
+# Usage:
+#   python scripts/pantheon_binned_to_csv.py --subset 200  # reasonable subset
+#   python -m fluxclock.cli_fit --model examples/fit_pantheon_full_cov.yaml \
+#     --sn examples/data/sn_mu_pantheon_full.csv --use-covariance \
+#     --report-aicbic --outbase runs/pantheon_full_cov_baseline
+
+mode: frw
+t_end: 12.0  # Extended evolution for full z coverage
+dt: 0.002    # Higher resolution for precision
+
+# Standard ΛCDM parameters optimized for Pantheon+ constraints
+params:
+  frw:
+    H0: 0.07        # H₀ ≈ 70 km/s/Mpc (code units)  
+    Omega_m: 0.315  # Planck+Pantheon preferred value
+    Omega_L: 0.685  # Corresponding ΩΛ
+    Omega_r: 8.5e-5 # Standard radiation density
+
+# Pure ΛCDM for baseline comparison
+mods: []
+
+integrator: rk4  # Maximum accuracy for covariance-weighted fitting

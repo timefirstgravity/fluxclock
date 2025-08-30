@@ -1,0 +1,20 @@
+z,type,value,sigma
+# SDSS DR16 BAO-only measurements (from official table)
+# MGS - only has DV/rd in BAO-only
+0.15,DV_over_rd,4.47,0.17
+# BOSS Galaxy z=0.38
+0.38,DM_over_rd,10.23,0.17
+0.38,DH_over_rd,25.00,0.76
+# BOSS Galaxy z=0.51
+0.51,DM_over_rd,13.36,0.21
+0.51,DH_over_rd,22.33,0.58
+# eBOSS LRG z=0.70
+0.70,DM_over_rd,17.86,0.33
+0.70,DH_over_rd,19.33,0.53
+# eBOSS ELG z=0.85
+0.85,DM_over_rd,18.33,0.62
+# eBOSS Quasar z=1.48
+1.48,DM_over_rd,30.69,0.80
+1.48,DH_over_rd,13.26,0.55
+# DES Y3 (independent measurement)
+0.835,DM_over_rd,18.92,0.51

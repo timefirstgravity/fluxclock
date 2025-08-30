@@ -1,0 +1,22 @@
+# FluxClock Data File Verification
+# SHA256 checksums for exact data reproduction
+# Generated: 2025-08-30
+# Verify with: sha256sum -c data-checksums.txt
+
+# Production dataset files (required for RESULTS.md reproduction)
+6028d4615b97cabf6272331e8a7be65b02045f602830042dcdd728b6d852f5bc  examples/data/sn_mu_pantheon_full.csv
+2dd41e502566b3d7bc1cfe20a9cb37fa64b44056b4f94fa5eb1c4f7a4946957b  examples/data/cc_Hz_real_curated.csv
+83ae71ee3a13b6d98e490a3042d297e21b7bbee6d59779ba2154ec579decb4b9  examples/data/bao_sdss_corrected.csv
+
+# Dataset descriptions:
+# sn_mu_pantheon_full.csv: Pantheon+ supernova distance moduli (100 binned points with covariance)
+# cc_Hz_real_curated.csv: Cosmic chronometer H(z) measurements (15 points)
+# bao_sdss_corrected.csv: SDSS DR16 BAO measurements (11 points, MGS z=0.15 DV/rd corrected)
+
+# Model configuration files (required for exact reproduction)
+1e4d3916cbf214346cced6bfa8053c53f7ec3ec15aff829c932523397fd5be33  examples/baseline_lcdm.yaml
+4f3006ba9cf6cbd4d9f787fa2330f93ed34fe596ec070ad93cda1dc132b9699c  profiles/production_hp015.yaml
+
+# Model descriptions:
+# baseline_lcdm.yaml: Standard ΛCDM cosmology configuration
+# production_hp015.yaml: Horizon Pressure α=0.015 validated configuration

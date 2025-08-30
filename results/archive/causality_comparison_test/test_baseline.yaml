@@ -1,0 +1,11 @@
+a0: 1.0
+dt: 0.001
+mode: frw
+mods: []
+params:
+  frw:
+    H0: 0.1
+    Omega_L: 0.7
+    Omega_m: 0.3
+    Omega_r: 8.4e-05
+t_end: 1.0

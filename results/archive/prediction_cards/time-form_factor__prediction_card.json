@@ -1,0 +1,51 @@
+{
+  "mod_name": "Time-Form Factor \u26a0\ufe0f",
+  "physics": "Time-domain notch filter with \u03c4 stages",
+  "parameters": {
+    "tau": [
+      0.1,
+      0.2,
+      0.4
+    ],
+    "stages": [
+      2,
+      3,
+      5
+    ]
+  },
+  "predictions": {
+    "H_eff_deviation": {
+      "z_range": [
+        0.0,
+        2.0
+      ],
+      "percent_suppression": [
+        90,
+        95,
+        98
+      ],
+      "signature": "Near-complete \u03c6_global suppression"
+    },
+    "redshift_drift": {
+      "z_test": [
+        0.2,
+        0.5,
+        1.0
+      ],
+      "dzdt_suppression": [
+        0.95,
+        0.98,
+        0.99
+      ],
+      "observability": "ELT null redshift drift test"
+    }
+  },
+  "falsifiability": {
+    "null_test": "If \u03c4 \u2192 \u221e: recovers \u039bCDM exactly",
+    "distinctive": "Extreme \u03c6_global suppression (>95%)",
+    "timeline": "Testable with ELT (2028+)"
+  },
+  "causality_status": "\u274c FAIL (acausal kernels, needs redesign)",
+  "warning": "Current implementation violates causality. Requires auxiliary field reconstruction.",
+  "status": "RESEARCH PROTOTYPE - Not production ready"
+}

@@ -1,0 +1,53 @@
+{
+  "model": {
+    "mode": "frw",
+    "t_end": 12.0,
+    "dt": 0.002,
+    "params": {
+      "frw": {
+        "H0": 0.07,
+        "Omega_m": 0.315,
+        "Omega_L": 0.685,
+        "Omega_r": 8.5e-05
+      }
+    },
+    "mods": [
+      {
+        "name": "horizon_pressure",
+        "kwargs": {
+          "alpha": 0.015,
+          "power": 2.0
+        }
+      }
+    ],
+    "integrator": "rk4"
+  },
+  "results": {
+    "cc": {
+      "chi2": 8.457992181243634,
+      "ndof": 14,
+      "alpha": 0.9973086641260904,
+      "covariance_used": false
+    },
+    "sn": {
+      "chi2": 291.412472744821,
+      "ndof": 99,
+      "beta": 0.050801662298964316,
+      "covariance_used": true
+    },
+    "bao": {
+      "chi2": 21.686057105137973,
+      "ndof": 10,
+      "s": 0.0069497455840241635,
+      "r_d_Mpc": 143.89015941803189
+    },
+    "combined": {
+      "chi2": 321.55652203120263,
+      "N": 126,
+      "k_nuisance": 3,
+      "AIC": 327.55652203120263,
+      "BIC": 336.06536775205706,
+      "chi2_per_dof": 2.6142806669203464
+    }
+  }
+}

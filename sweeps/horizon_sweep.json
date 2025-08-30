@@ -1,0 +1,247 @@
+[
+  {
+    "phi_global_slope": -0.06929759886593322,
+    "max_flux_moment": NaN,
+    "success": true,
+    "alpha": 0.01,
+    "power": 1.0
+  },
+  {
+    "phi_global_slope": -0.0698123604686828,
+    "max_flux_moment": NaN,
+    "success": true,
+    "alpha": 0.01,
+    "power": 1.5
+  },
+  {
+    "phi_global_slope": -0.06994855354288873,
+    "max_flux_moment": NaN,
+    "success": true,
+    "alpha": 0.01,
+    "power": 2.0
+  },
+  {
+    "phi_global_slope": -0.06998458684024857,
+    "max_flux_moment": NaN,
+    "success": true,
+    "alpha": 0.01,
+    "power": 2.5
+  },
+  {
+    "phi_global_slope": -0.06999412035440675,
+    "max_flux_moment": NaN,
+    "success": true,
+    "alpha": 0.01,
+    "power": 3.0
+  },
+  {
+    "phi_global_slope": -0.06789769489934361,
+    "max_flux_moment": NaN,
+    "success": true,
+    "alpha": 0.03,
+    "power": 1.0
+  },
+  {
+    "phi_global_slope": -0.06944198107450071,
+    "max_flux_moment": NaN,
+    "success": true,
+    "alpha": 0.03,
+    "power": 1.5
+  },
+  {
+    "phi_global_slope": -0.06985056039280643,
+    "max_flux_moment": NaN,
+    "success": true,
+    "alpha": 0.03,
+    "power": 2.0
+  },
+  {
+    "phi_global_slope": -0.06995866029158808,
+    "max_flux_moment": NaN,
+    "success": true,
+    "alpha": 0.03,
+    "power": 2.5
+  },
+  {
+    "phi_global_slope": -0.06998726083452299,
+    "max_flux_moment": NaN,
+    "success": true,
+    "alpha": 0.03,
+    "power": 3.0
+  },
+  {
+    "phi_global_slope": -0.06649778897302265,
+    "max_flux_moment": NaN,
+    "success": true,
+    "alpha": 0.05,
+    "power": 1.0
+  },
+  {
+    "phi_global_slope": -0.06907160154313866,
+    "max_flux_moment": NaN,
+    "success": true,
+    "alpha": 0.05,
+    "power": 1.5
+  },
+  {
+    "phi_global_slope": -0.06975256723312054,
+    "max_flux_moment": NaN,
+    "success": true,
+    "alpha": 0.05,
+    "power": 2.0
+  },
+  {
+    "phi_global_slope": -0.06993273374224962,
+    "max_flux_moment": NaN,
+    "success": true,
+    "alpha": 0.05,
+    "power": 2.5
+  },
+  {
+    "phi_global_slope": -0.06998040131460027,
+    "max_flux_moment": NaN,
+    "success": true,
+    "alpha": 0.05,
+    "power": 3.0
+  },
+  {
+    "phi_global_slope": -0.06439792640902879,
+    "max_flux_moment": NaN,
+    "success": true,
+    "alpha": 0.08,
+    "power": 1.0
+  },
+  {
+    "phi_global_slope": -0.0685160319888791,
+    "max_flux_moment": NaN,
+    "success": true,
+    "alpha": 0.08,
+    "power": 1.5
+  },
+  {
+    "phi_global_slope": -0.06960557747558714,
+    "max_flux_moment": NaN,
+    "success": true,
+    "alpha": 0.08,
+    "power": 2.0
+  },
+  {
+    "phi_global_slope": -0.06989384391699281,
+    "max_flux_moment": NaN,
+    "success": true,
+    "alpha": 0.08,
+    "power": 2.5
+  },
+  {
+    "phi_global_slope": -0.06997011203461667,
+    "max_flux_moment": NaN,
+    "success": true,
+    "alpha": 0.08,
+    "power": 3.0
+  },
+  {
+    "phi_global_slope": -0.06299801558334985,
+    "max_flux_moment": NaN,
+    "success": true,
+    "alpha": 0.1,
+    "power": 1.0
+  },
+  {
+    "phi_global_slope": -0.06814565211456211,
+    "max_flux_moment": NaN,
+    "success": true,
+    "alpha": 0.1,
+    "power": 1.5
+  },
+  {
+    "phi_global_slope": -0.06950758429189481,
+    "max_flux_moment": NaN,
+    "success": true,
+    "alpha": 0.1,
+    "power": 2.0
+  },
+  {
+    "phi_global_slope": -0.06986791736597513,
+    "max_flux_moment": NaN,
+    "success": true,
+    "alpha": 0.1,
+    "power": 2.5
+  },
+  {
+    "phi_global_slope": -0.06996325251457308,
+    "max_flux_moment": NaN,
+    "success": true,
+    "alpha": 0.1,
+    "power": 3.0
+  },
+  {
+    "phi_global_slope": -0.059498229945214705,
+    "max_flux_moment": NaN,
+    "success": true,
+    "alpha": 0.15,
+    "power": 1.0
+  },
+  {
+    "phi_global_slope": -0.06721970182860214,
+    "max_flux_moment": NaN,
+    "success": true,
+    "alpha": 0.15,
+    "power": 1.5
+  },
+  {
+    "phi_global_slope": -0.06926260129065293,
+    "max_flux_moment": NaN,
+    "success": true,
+    "alpha": 0.15,
+    "power": 2.0
+  },
+  {
+    "phi_global_slope": -0.06980310098550115,
+    "max_flux_moment": NaN,
+    "success": true,
+    "alpha": 0.15,
+    "power": 2.5
+  },
+  {
+    "phi_global_slope": -0.06994610371425154,
+    "max_flux_moment": NaN,
+    "success": true,
+    "alpha": 0.15,
+    "power": 3.0
+  },
+  {
+    "phi_global_slope": -0.05599843205853722,
+    "max_flux_moment": NaN,
+    "success": true,
+    "alpha": 0.2,
+    "power": 1.0
+  },
+  {
+    "phi_global_slope": -0.06629375068526319,
+    "max_flux_moment": NaN,
+    "success": true,
+    "alpha": 0.2,
+    "power": 1.5
+  },
+  {
+    "phi_global_slope": -0.06901761822939577,
+    "max_flux_moment": NaN,
+    "success": true,
+    "alpha": 0.2,
+    "power": 2.0
+  },
+  {
+    "phi_global_slope": -0.06973828460081559,
+    "max_flux_moment": NaN,
+    "success": true,
+    "alpha": 0.2,
+    "power": 2.5
+  },
+  {
+    "phi_global_slope": -0.06992895491363885,
+    "max_flux_moment": NaN,
+    "success": true,
+    "alpha": 0.2,
+    "power": 3.0
+  }
+]

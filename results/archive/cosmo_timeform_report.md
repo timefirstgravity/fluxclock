@@ -1,0 +1,42 @@
+# FluxClock Report
+
+**Mode:** `frw`  
+**FRW:** Ωm=0.3, Ωr=8.4e-05, ΩΛ=0.7, H0=0.07 (code units)
+
+**Mods:**
+- `time_form_factor` {'tau': 0.2, 'stages': 3}
+
+## Clock Channel (phi_global)
+- Slope (code units): `8.151233e-04`
+- Slope (1/s): `8.151233e-04` (code_time = 1.0 s)
+- R^2 of linear fit: `0.185618`
+
+## Flux Channel (local)
+- *No flux diagnostics present.*
+
+## Config
+```json
+{
+  "mode": "frw",
+  "t_end": 2.0,
+  "dt": 0.001,
+  "a0": 1.0,
+  "params": {
+    "frw": {
+      "H0": 0.07,
+      "Omega_m": 0.3,
+      "Omega_r": 8.4e-05,
+      "Omega_L": 0.7
+    }
+  },
+  "mods": [
+    {
+      "name": "time_form_factor",
+      "kwargs": {
+        "tau": 0.2,
+        "stages": 3
+      }
+    }
+  ]
+}
+```

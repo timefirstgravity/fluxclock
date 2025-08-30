@@ -1,0 +1,83 @@
+# FluxClock Data v1 Production Lock
+# This file freezes the canonical configuration for reproducible results
+# Generated after successful BAO fix and real data integration
+
+version: "DATA_V1"
+date: "2024"
+status: "PRODUCTION"
+
+# Calibration (REQUIRED for all runs)
+code_time_sec: 3.085678e16
+
+# Canonical observational datasets
+datasets:
+  supernovae:
+    file: "examples/data/sn_mu_pantheon_full.csv"
+    covariance: "examples/data/sn_mu_pantheon_full_covariance.txt"
+    source: "Pantheon+ binned (100 SNe)"
+    
+  cosmic_chronometers:
+    file: "examples/data/cc_Hz_real_curated.csv"
+    source: "Moresco compilation + LEGA-C (15 points, z<1.5)"
+    
+  bao:
+    file: "examples/data/bao_sdss_corrected.csv"
+    source: "SDSS DR16 BAO-only + DES Y3 (11 points)"
+    note: "MGS z=0.15 uses DV/rd only (website DM/DH values incorrect)"
+
+# Reference models
+models:
+  baseline:
+    file: "examples/baseline_lcdm.yaml"
+    description: "Pure ΛCDM (Ωm=0.315, ΩΛ=0.685)"
+    
+  best_alternative:
+    file: "profiles/production_hp015.yaml"
+    description: "Horizon Pressure α=0.015"
+
+# Validated results
+results:
+  lcdm:
+    chi2_combined: 321.61
+    aic: 327.61
+    bic: 336.12
+    chi2_per_dof: 2.61
+    nuisance:
+      cc_alpha: 0.996
+      sn_beta: 0.053
+      bao_rd_mpc: 143.7
+      
+  horizon_pressure:
+    chi2_combined: 321.56
+    aic: 327.56
+    bic: 336.07
+    chi2_per_dof: 2.61
+    nuisance:
+      cc_alpha: 0.997
+      sn_beta: 0.051
+      bao_rd_mpc: 143.9
+      
+  comparison:
+    delta_aic: -0.05
+    delta_bic: -0.05
+    interpretation: "Statistically equivalent (|ΔAIC| < 2)"
+
+# Production command template
+command: |
+  python -m fluxclock.cli_fit \
+    --model [MODEL_YAML] \
+    --sn examples/data/sn_mu_pantheon_full.csv --use-covariance \
+    --cc examples/data/cc_Hz_real_curated.csv \
+    --bao examples/data/bao_sdss_corrected.csv \
+    --code-time-sec 3.085678e16 \
+    --report-aicbic \
+    --outbase runs/[OUTPUT_NAME]
+
+# Validation criteria
+validation:
+  - "All nuisance parameters in physical ranges"
+  - "χ²/dof ~ 2-3 acceptable for cosmological data"
+  - "r_d ~ 144 Mpc consistent with Planck"
+  - "Models statistically indistinguishable"
+
+status_message: "DATA V1 LOCKED - Production ready with real observational data"

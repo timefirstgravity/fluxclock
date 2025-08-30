@@ -1,0 +1,35 @@
+{
+  "model": {
+    "mode": "frw",
+    "t_end": 10.0,
+    "dt": 0.001,
+    "a0": 1.0,
+    "params": {
+      "frw": {
+        "H0": 0.07,
+        "Omega_m": 0.3,
+        "Omega_r": 8.4e-05,
+        "Omega_L": 0.7
+      }
+    },
+    "mods": []
+  },
+  "results": {
+    "cc": null,
+    "sn": {
+      "chi2": 283.95932095983477,
+      "ndof": 99,
+      "beta": 82.49288490413583,
+      "covariance_used": true
+    },
+    "bao": null,
+    "combined": {
+      "chi2": 283.95932095983477,
+      "N": 100,
+      "k_nuisance": 1,
+      "AIC": 285.95932095983477,
+      "BIC": 288.56449114582284,
+      "chi2_per_dof": 2.8682759692912603
+    }
+  }
+}

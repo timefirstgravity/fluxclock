@@ -1,0 +1,55 @@
+{
+  "mod_name": "K-Form Factor",
+  "physics": "Spatial degravitation G_eff(k) = G/(1+(k/k_c)^\u03bd)",
+  "parameters": {
+    "k_c": [
+      10,
+      20,
+      50
+    ],
+    "nu": [
+      1.5,
+      2.0,
+      3.0
+    ]
+  },
+  "predictions": {
+    "structure_growth": {
+      "fsigma8_suppression": [
+        5,
+        15,
+        30
+      ],
+      "scale_dependence": "Suppression for k > k_c only",
+      "observability": "DESI BAO + RSD measurements"
+    },
+    "weak_lensing": {
+      "S8_suppression": [
+        3,
+        8,
+        20
+      ],
+      "scale_cut": "k_c ~ 20 h/Mpc \u2192 \u2113 ~ 3000 (DES/Euclid)",
+      "signature": "High-\u2113 C_\u2113^\u03b3\u03b3 power suppression"
+    },
+    "cluster_abundance": {
+      "mass_function_change": [
+        -10,
+        -20,
+        -35
+      ],
+      "signature": "Fewer massive clusters, preserved low-mass",
+      "observability": "eROSITA + Rubin LSST (2024+)"
+    },
+    "H_eff_background": {
+      "deviation": "< 0.1%",
+      "signature": "No background cosmology change"
+    }
+  },
+  "falsifiability": {
+    "null_test": "If k_c \u2192 \u221e: recovers GR exactly",
+    "distinctive": "Scale-selective structure suppression only",
+    "timeline": "Testable with DESI Y1 (2024)"
+  },
+  "causality_status": "\u2705 PASS (flux channel, no timing issues)"
+}

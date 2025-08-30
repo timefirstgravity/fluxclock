@@ -1,0 +1,36 @@
+Loading Pantheon+ data from: /Users/adam/Desktop/time_first_gravity/src/snfit_Pantheon/pantheon_official/Pantheon+_Data/4_DISTANCES_AND_COVAR/Pantheon+SH0ES.dat
+Loaded 1701 supernovae from Pantheon+SH0ES.dat
+Using subset of first 200 data points
+Redshift range: 0.0012 - 0.0158
+Distance modulus range: 28.999 - 34.343
+Diagonal uncertainty range: 0.2163 - 1.5175
+Loading covariance matrix from: /Users/adam/Desktop/time_first_gravity/src/snfit_Pantheon/pantheon_official/Pantheon+_Data/4_DISTANCES_AND_COVAR/Pantheon+SH0ES_STAT+SYS.cov
+Extracted 200×200 covariance submatrix
+{
+  "cc": {
+    "chi2": NaN,
+    "ndof": 11,
+    "alpha": 1.0,
+    "covariance_used": false
+  },
+  "sn": {
+    "chi2": 365.74668514469977,
+    "ndof": 199,
+    "beta": 71.33637724547181,
+    "covariance_used": true
+  },
+  "bao": {
+    "chi2": 36.344924867047695,
+    "ndof": 4,
+    "s": 990332115613.9675,
+    "r_d_Mpc": 1.0097622648337914e-12
+  },
+  "combined": {
+    "chi2": NaN,
+    "N": 217,
+    "k_nuisance": 3,
+    "AIC": NaN,
+    "BIC": NaN,
+    "chi2_per_dof": NaN
+  }
+}

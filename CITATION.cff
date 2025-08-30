@@ -1,0 +1,47 @@
+# CITATION.cff for FluxClock
+# This file enables automatic citation generation via Zenodo/GitHub
+
+cff-version: 1.2.0
+title: "FluxClock: Gravitational Field Dynamics Simulation Framework"
+message: "If you use FluxClock in your research, please cite it using this metadata."
+type: software
+version: "0.1.0"
+date-released: "2025-08-30"
+abstract: |
+  FluxClock is a production-ready Python framework for simulating gravitational 
+  field dynamics with support for imagination modifications - novel clock and flux 
+  channel modifications that provide falsifiable alternatives to dark energy and 
+  modified gravity models. This release includes full integration with Pantheon+ 
+  supernovae, SDSS DR16 BAO, and cosmic chronometer data.
+
+keywords:
+  - cosmology
+  - dark energy
+  - gravitational dynamics
+  - horizon pressure
+  - data confrontation
+  - Bayesian model comparison
+
+license: MIT
+
+repository-code: "https://github.com/user/fluxclock"
+
+authors:
+  - family-names: "Snyder"
+    given-names: "Adam"
+    orcid: "https://orcid.org/0009-0008-8860-8139"
+    
+preferred-citation:
+  type: article
+  title: "Horizon Pressure as a Statistically Equivalent Alternative to ΛCDM"
+  message: "Main scientific result from FluxClock v1.0"
+  abstract: |
+    We demonstrate that Horizon Pressure (α=0.015) provides a statistically 
+    equivalent alternative to ΛCDM when confronted with current SN+BAO+CC 
+    observational data (ΔAIC = -0.05), while predicting measurable redshift 
+    drift differences detectable by next-generation surveys.
+  keywords:
+    - cosmology
+    - dark energy alternatives
+    - horizon pressure
+    - observational tests
